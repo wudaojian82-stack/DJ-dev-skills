@@ -195,7 +195,7 @@ Anything left unspecified uses the default: 2–3 sub-agents on a fast, lightwei
 
 ## Further reading
 
-This workflow is distilled from maintaining multi-module software long-term with AI agents. Related write-ups on Oil Book (in Chinese):
+This workflow is distilled from maintaining multi-module software long-term with AI agents. Related write-ups on DJ Book (in Chinese):
 
 - [Managing Complex Projects with AI Long-Term](https://book.oiloil.org/articles/agent-long-project-management?utm_source=github&utm_medium=referral&utm_campaign=oil-dev-skills-readme-en): Model division of labor, test tiering, and ongoing rule and doc maintenance.
 - [Getting the Most Out of Sub-Agents](https://book.oiloil.org/articles/subagent-workflow?utm_source=github&utm_medium=referral&utm_campaign=oil-dev-skills-readme-en): When to split work across sub-agents, role boundaries, and cross-tool delegation.
